@@ -1,0 +1,131 @@
+.container {
+    padding: 2rem;
+    background: var(--bg-card);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.titleIcon {
+    font-size: 1.3rem;
+}
+
+.total {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+}
+
+.heatmapWrapper {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+}
+
+.dayLabels {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding-top: 22px;
+}
+
+.dayLabel {
+    font-size: 0.6rem;
+    color: var(--text-muted);
+    height: 12px;
+    line-height: 12px;
+    text-align: right;
+    padding-right: 4px;
+}
+
+.heatmapContent {
+    flex: 1;
+    min-width: 0;
+}
+
+.monthLabels {
+    display: grid;
+    grid-template-columns: repeat(26, 1fr);
+    margin-bottom: 4px;
+    height: 18px;
+}
+
+.monthLabel {
+    font-size: 0.6rem;
+    color: var(--text-muted);
+}
+
+.grid {
+    display: flex;
+    gap: 3px;
+}
+
+.weekCol {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.cell {
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+    transition: all var(--transition-fast);
+    cursor: pointer;
+}
+
+.cell:hover {
+    transform: scale(1.5);
+    outline: 1px solid var(--accent-primary);
+    outline-offset: 1px;
+}
+
+.legend {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    justify-content: flex-end;
+    margin-top: 1rem;
+}
+
+.legendLabel {
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    margin: 0 4px;
+}
+
+.legendCell {
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+}
+
+@media (max-width: 640px) {
+    .container {
+        padding: 1.5rem;
+    }
+
+    .cell {
+        width: 10px;
+        height: 10px;
+    }
+}
