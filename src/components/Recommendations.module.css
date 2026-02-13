@@ -1,0 +1,152 @@
+.container {
+    padding: 2rem;
+    background: var(--bg-card);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.header {
+    margin-bottom: 1.5rem;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 0.3rem;
+}
+
+.titleIcon {
+    font-size: 1.3rem;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.card {
+    display: flex;
+    gap: 16px;
+    padding: 16px 0;
+    animation: fadeInUp 0.4s ease-out both;
+}
+
+.card+.card {
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.cardLeft {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+.number {
+    font-size: 0.75rem;
+    font-weight: 700;
+    font-family: var(--font-mono);
+    color: var(--accent-primary);
+    background: rgba(124, 58, 237, 0.1);
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.connector {
+    width: 1px;
+    flex: 1;
+    background: rgba(124, 58, 237, 0.15);
+    min-height: 10px;
+}
+
+.cardContent {
+    flex: 1;
+    min-width: 0;
+}
+
+.cardHeader {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+}
+
+.cardIcon {
+    font-size: 1rem;
+}
+
+.cardTitle {
+    font-size: 0.95rem;
+    font-weight: 600;
+    flex: 1;
+}
+
+.impactBadge {
+    font-size: 0.65rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: var(--radius-full);
+    border: 1px solid;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.cardDesc {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.repoTags {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.repoTagLabel {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.repoTag {
+    font-size: 0.7rem;
+    font-family: var(--font-mono);
+    color: var(--accent-secondary);
+    background: rgba(6, 182, 212, 0.08);
+    border: 1px solid rgba(6, 182, 212, 0.2);
+    padding: 2px 8px;
+    border-radius: var(--radius-full);
+    white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+    .container {
+        padding: 1.5rem;
+    }
+
+    .cardLeft {
+        display: none;
+    }
+}
